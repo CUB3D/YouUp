@@ -12,7 +12,7 @@ actix-web = "=4.20.0"
 actix-files = "=0.7.5"
 actix-identity = "=0.10.0"
 actix-session = { version = "=0.12.0", features = ["cookie-session"] }
-http = "=1.5.0"
+http = "=1.6.0"
 rand = "=0.10.4"
 serde = { version = "=1.0.229", features = ["derive"] }
 askama = "=0.16.1"
