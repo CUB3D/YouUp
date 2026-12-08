@@ -17,7 +17,7 @@ rand = "=0.10.4"
 serde = { version = "=1.0.229", features = ["derive"] }
 askama = "=0.16.1"
 chrono = "=0.4.45"
-diesel = { version = "=2.4.0", features = ["r2d2", "mysql", "chrono"] }
+diesel = { version = "=2.4.1", features = ["r2d2", "mysql", "chrono"] }
 mysqlclient-sys = { version = "=0.5.5" }
 diesel_migrations = "=2.4.0"
 dotenv = "=0.15.0"
