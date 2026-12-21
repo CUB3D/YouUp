@@ -87,14 +87,15 @@ dependencies = [
 
 [[package]]
 name = "actix-identity"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "41f5914fcba96c90af6999a799199c81e9e6cfdb2c2539525cfef996d8efdf6d"
+checksum = "c2d799f85637dd52e33ee838c130a039252b0d5a74162cb9c439f740b009b452"
 dependencies = [
  "actix-service",
  "actix-session",
  "actix-web",
  "derive_more",
+ "err-report",
  "futures-core",
  "serde",
  "tracing",
@@ -1124,6 +1125,12 @@ name = "equivalent"
 version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
+
+[[package]]
+name = "err-report"
+version = "0.1.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5bb4f001d0c6b9fb6de1fde9a65b19c0958dd4b5e6bce04676a10a33255f367d"
 
 [[package]]
 name = "errno"
